@@ -1,180 +1,279 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Travel Agency</title>
-    <link rel="icon" type="image/x-icon" href="tra.jpg" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRISH TRAVELS | Explore The World</title>
+  <link rel="icon" type="image/x-icon" href="tra.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-  <body>
-    <header>
-      <div class="container nav">
-        <h1 class="logo">KRISH TRAVELS</h1>
-        <ul class="nav-links">
-          <li><a href="#Home">Home</a></li>
-          <li><a href="#Destination">Destination</a></li>
-          <li><a href="#packages">Packages</a></li>
-          <li><a href="#contact">Contacts</a></li>
-        </ul>
-      </div>
-    </header>
-    <div class="bac">
-      <center>
-        <h1 id="Home">Home</h1>
-        <br>
-        <h1>LIFE AS A ADVENTURE</h1>
-        <br>
-        <img src="fro.jpg" title="panama" width="900px" /><br />
-        <h1 id="Destination">Destination</h1>
-        <h2>Let's Begin New journey</h2>
-        <br>
-      
-      <p><b>“The journey shapes you more than the destination rewards you."<br>
-        “Growth begins the moment you step outside your comfort zone.”<br>
-        “A journey is not about miles traveled, but lessons learned.”<br>
-        “Every step forward rewrites your story.”<br>
-        “Your pace doesn’t matter — your direction does."</b></p>
-        </center>
-      <div class="co3">
-        <div class="co1">
-          <img src="paris.jpg" width="300px" height="300px" />
-          <h1>Paris</h1>
-        </div>
-        <div class="co4">
-          <img src="mal.jpg" width="300px" height="300px" />
-          <h1>Malaysia</h1>
-        </div>
-        <div class="co5">
-          <img src="dub.jpg" width="300px" height="300px" />
-          <h1>Dubai</h1>
-        </div>
-      </div>
-      <br>
-      <br>
-      <center>
-        <h1>Paris</h1>
-        <ul>
-          <p ><b>Eiffel Tower<br>
-
-Louvre Museum<br>
-
-Seine River Cruise<br>
-
-Notre Dame Cathedral<br>
-
-Champs-Élysées & Arc de Triomphe </b></p>
-<br>
-
-        </ul>
-        <h1>Dubai</h1>
-        <ul>
-          <P><b>
-          
-
-Burj Khalifa<br>
-
-Dubai Mall<br>
-
-Desert Safari<br>
-
-Dubai Marina<br>
-
-Palm Jumeirah
-          </b></P>
-          <br>
-          
-
-        </ul>
-        <h1>Malaysia</h1>
-        <ul>
-          <p ><b>Petronas Twin Towers (Kuala Lumpur)<br>
-
-Batu Caves<br>
-
-Langkawi Beach<br>
-
-Genting Highlands<br>
-
-Sunway Lagoon</b></p>
-
-        </ul>
-      </center>
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav">
+      <h1 class="logo">KRISH <span>TRAVELS</span></h1>
+      <ul class="nav-links">
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#Destination">Destination</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </div>
-    <div class="bac2">
-      <h1 id="packages" style="text-align:  center;color: aliceblue;">Packages</h1>
-      <div class="pack4">
-        <div class="pack1">
-          <img src="singa.jpg" width="300px" height="200px" />
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="Home">
+    <div class="hero-content">
+      <p class="small-title">✈️ EXPLORE THE WORLD</p>
+      <h1>
+        LIFE IS SHORT.<br>
+        <span>TRAVEL MORE.</span>
+      </h1>
+      <p>
+        Discover beautiful destinations, experience new cultures
+        and create unforgettable memories with Krish Travels.
+      </p>
+      <a href="#Destination" class="hero-btn">
+        Explore Destinations →
+      </a>
+    </div>
+  </section>
+
+  <!-- DESTINATION SECTION -->
+  <section class="destination-section" id="Destination">
+    <div class="section-heading">
+      <p>DISCOVER YOUR NEXT ADVENTURE</p>
+      <h1>Popular Destinations</h1>
+      <span>
+        Let's begin a new journey and explore the beauty of the world.
+      </span>
+    </div>
+
+    <div class="quote-box">
+      <p>
+        "The journey shapes you more than the destination rewards you."
+      </p>
+      <p>
+        "Collect memories, not things."
+      </p>
+    </div>
+
+    <!-- DESTINATION CARDS -->
+    <div class="destination-container">
+      <div class="destination-card">
+        <img src="paris.jpg" alt="Paris">
+        <div class="card-content">
+          <p>FRANCE 🇫🇷</p>
+          <h2>Paris</h2>
+          <span>
+            The city of lights, love and timeless beauty.
+          </span>
+          <a href="#paris">Explore →</a>
+        </div>
+      </div>
+
+      <div class="destination-card">
+        <img src="mal.jpg" alt="Malaysia">
+        <div class="card-content">
+          <p>MALAYSIA 🇲🇾</p>
+          <h2>Malaysia</h2>
+          <span>
+            Tropical beaches, modern cities and adventure.
+          </span>
+          <a href="#malaysia">Explore →</a>
+        </div>
+      </div>
+
+      <div class="destination-card">
+        <img src="dub.jpg" alt="Dubai">
+        <div class="card-content">
+          <p>UAE 🇦🇪</p>
+          <h2>Dubai</h2>
+          <span>
+            Luxury, modern architecture and desert adventures.
+          </span>
+          <a href="#dubai">Explore →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATION DETAILS -->
+  <section class="places-section">
+    <div class="place" id="paris">
+      <h2>🇫🇷 Paris</h2>
+      <div class="place-list">
+        <span>🗼 Eiffel Tower</span>
+        <span>🎨 Louvre Museum</span>
+        <span>🚢 Seine River Cruise</span>
+        <span>⛪ Notre Dame Cathedral</span>
+        <span>🏛️ Arc de Triomphe</span>
+      </div>
+    </div>
+
+    <div class="place" id="dubai">
+      <h2>🇦🇪 Dubai</h2>
+      <div class="place-list">
+        <span>🏙️ Burj Khalifa</span>
+        <span>🛍️ Dubai Mall</span>
+        <span>🏜️ Desert Safari</span>
+        <span>🌊 Dubai Marina</span>
+        <span>🌴 Palm Jumeirah</span>
+      </div>
+    </div>
+
+    <div class="place" id="malaysia">
+      <h2>🇲🇾 Malaysia</h2>
+      <div class="place-list">
+        <span>🏙️ Petronas Twin Towers</span>
+        <span>🛕 Batu Caves</span>
+        <span>🏖️ Langkawi Beach</span>
+        <span>⛰️ Genting Highlands</span>
+        <span>🎢 Sunway Lagoon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages-section" id="packages">
+    <div class="section-heading light">
+      <p>CHOOSE YOUR EXPERIENCE</p>
+      <h1>Travel Packages</h1>
+      <span>
+        Find the perfect package for your next adventure.
+      </span>
+    </div>
+
+    <div class="package-container">
+      <!-- BASIC -->
+      <div class="package-card">
+        <img src="singa.jpg" alt="Basic Package">
+        <div class="package-content">
+          <p class="package-type">STARTER</p>
           <h2>Basic</h2>
-          <p>
-            <b>-3 star,4 star hotels</b><br>
-            <b>-3 activities</b><br>
-            <b>-airport pickup and drop</b><br>
-            <b>-Selected meals</b>
-            <br>
-            <br>
-            <h3>$500 per person</h3>
-          </p>
+          <h3>$500 <small>/ person</small></h3>
+          <hr>
+          <p>✓ 3 Star Hotel</p>
+          <p>✓ Selected Meals</p>
+          <p>✓ City Sightseeing</p>
+          <p>✓ Airport Transfer</p>
+          <button>Choose Package</button>
         </div>
-        <div class="pack2">
-          <img src="singa 1.jpg" width="300px" height="200px" />
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="package-card popular">
+        <div class="popular-tag">POPULAR</div>
+        <img src="singa 1.jpg" alt="Premium Package">
+        <div class="package-content">
+          <p class="package-type">MOST CHOSEN</p>
           <h2>Premium</h2>
-          <p>
-            <b>-4star,5star hotels</b><br>
-            <b>-7activities</b><br>
-            <b>-airport pickup and drop</b><br>
-            <b>-Selected Meals</b>
-            <br>
-            <br>
-            <h3>$800 per person</h3>
-          </p>
+          <h3>$800 <small>/ person</small></h3>
+          <hr>
+          <p>✓ 4 Star Hotel</p>
+          <p>✓ Breakfast & Dinner</p>
+          <p>✓ Guided Sightseeing</p>
+          <p>✓ Airport Pickup & Drop</p>
+          <p>✓ Selected Activities</p>
+          <button>Choose Package</button>
         </div>
-        <div class="pack3">
-          <img src="singa 2.jpg" width="300px" height="200px" />
+      </div>
+
+      <!-- LUXURY -->
+      <div class="package-card">
+        <img src="singa 2.jpg" alt="Luxury Package">
+        <div class="package-content">
+          <p class="package-type">PREMIUM EXPERIENCE</p>
           <h2>Luxury</h2>
-          <p>
-            <b>-7 star hotels</b><br>
-            <b>-14 activities</b><br>
-            <b>-airport pickup and drop</b><br>
-            <b>-Selected meals</b>
-            <br>
-            <br>
-            <h3>$1500 per person</h3>
-          </p>
+          <h3>$1500 <small>/ person</small></h3>
+          <hr>
+          <p>✓ Airport Pickup & Drop</p>
+          <button>Choose Package</button>
         </div>
       </div>
     </div>
-    <h1>Some Other Details</h1>
-    <p><b>Package Name
+  </section>
 
-Destination / Country<br>
+  <!-- WHY CHOOSE US -->
+  <section class="why-section">
+    <div class="section-heading">
+      <p>TRAVEL WITH CONFIDENCE</p>
+      <h1>Why Choose Krish Travels?</h1>
+    </div>
 
-Duration (Days / Nights)<br>
+    <div class="why-container">
+      <div class="why-card">
+        <div>🌍</div>
+        <h2>Global Destinations</h2>
+        <p>
+          Explore beautiful destinations around the world.
+        </p>
+      </div>
 
-Price (per person / per couple)<br>
+      <div class="why-card">
+        <div>💰</div>
+        <h2>Affordable Packages</h2>
+        <p>
+          Travel comfortably with packages designed for every budget.
+        </p>
+      </div>
 
-Places Covered<br>
+      <div class="why-card">
+        <div>🛎️</div>
+        <h2>24/7 Support</h2>
+        <p>
+          Our team is always ready to help you during your journey.
+        </p>
+      </div>
+    </div>
+  </section>
 
-Hotel Details (3 star / 4 star / 5 star)<br>
+  <!-- PACKAGE DETAILS -->
+  <section class="details-section">
+    <h1>What's Included?</h1>
+    <div class="details-container">
+      <span>🏨 Hotel Stay</span>
+      <span>🍽️ Meals</span>
+      <span>🚕 Transportation</span>
+      <span>🎯 Sightseeing</span>
+      <span>🏄 Activities</span>
+      <span>🛡️ Travel Support</span>
+    </div>
+  </section>
 
-Meals (Breakfast / Dinner)<br>
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-content">
+      <p>READY FOR YOUR NEXT ADVENTURE?</p>
+      <h1>Let's Plan Your Journey ✈️</h1>
+      <p>
+        Contact us today and start planning your dream vacation.
+      </p>
+      <div class="contact-info">
+        <h2>Krish Travels</h2>
+        <p>👤 Yogeshwaran S</p>
+        <p>
+          📧
+          <a href="mailto:yogesh123@gmail.com">
+            yogesh123@gmail.com
+          </a>
+        </p>
+        <p>📞 9874563210</p>
+      </div>
+    </div>
+  </section>
 
-Transport (Flight / Train / Cab)<br>
+  <!-- FOOTER -->
+  <footer>
+    <h2>KRISH TRAVELS ✈️</h2>
+    <p>
+      Explore. Experience. Remember.
+    </p>
+    <p>
+      © 2026 Krish Travels. All Rights Reserved.
+    </p>
+  </footer>
 
-Sightseeing Included<br>
-
-Activities (Cruise, Adventure, etc.)<br>
-
-Inclusions<br>
-
-Exclusions</b></p>
-<h1 id="contact" style="text-align: center;">Contacts</h1>
-<div class="last">
-  <h2>Yogeshwaran s</h2>
-  <a href="mailto:">yogesh123@gmail.com</a>
-  <p>contact:9874563210</p>
-</div>
-  </body>
+</body>
 </html>
